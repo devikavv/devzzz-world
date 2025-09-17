@@ -1,0 +1,97 @@
+/* style.css */
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fdfdfd;
+  color: #333;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 960px;
+  margin: auto;
+  padding: 20px;
+}
+
+.site-header {
+  background: linear-gradient(to right, #4facfe, #00f2fe);
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.navbar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  background-color: #333;
+}
+
+.navbar li {
+  margin: 0;
+}
+
+.navbar a {
+  display: block;
+  padding: 15px 20px;
+  color: white;
+  text-decoration: none;
+}
+
+.navbar a:hover,
+.navbar a.active {
+  background-color: #00bcd4;
+}
+
+.intro, .featured-posts, .newsletter {
+  margin: 40px 0;
+  padding: 20px;
+  background-color: #fafafa;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.btn, .read-more, button {
+  display: inline-block;
+  background: #00bcd4;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn:hover, .read-more:hover, button:hover {
+  background: #0097a7;
+}
+
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+.reviews {
+  background-color: #ffffff;
+  border-top: 1px solid #ddd;
+  padding: 2rem;
+  margin-top: 2rem;
+}
+
+.review {
+  background-color: #f1f1f1;
+  padding: 1rem 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.review p {
+  margin: 0.5rem 0;
+}
+
